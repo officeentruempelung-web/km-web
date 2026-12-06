@@ -1,6 +1,41 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<!-- =========================================================
+         GOOGLE CONSENT MODE v2 (Standard: alles abgelehnt)
+         Muss VOR CookieHub und Google Tag Manager stehen.
+    ========================================================== -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    functionality_storage: 'denied',
+    personalization_storage: 'denied',
+    security_storage: 'granted',
+    wait_for_update: 500
+});
+</script>
+<!-- =========================================================
+         COOKIEHUB (setzt Consent-Status, bevor Google-Tags feuern)
+    ========================================================== -->
+<script src="https://cdn.cookiehub.eu/c2/e1cf5534.js"></script>
+<script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function (event) {
+            var cpm = {};
+            window.cookiehub.load(cpm);
+        });
+    </script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WDXC2PSS');</script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Impressum | K.M. Entrümpelung & Transport</title>
@@ -10,6 +45,10 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WDXC2PSS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
   <header class="site-header scrolled" id="siteHeader">
   <div class="nav-wrap">
@@ -53,7 +92,7 @@
     <h2>Kontakt</h2>
     <p>
       Telefon: <a href="tel:+436601727026">+43 660 17 27 026</a><br>
-      E-Mail: <a href="mailto:office.entruempelung@gmail.com">office.entruempelung@gmail.com</a><br>
+      E-Mail: <a href="/cdn-cgi/l/email-protection#bfd0d9d9d6dcda91dad1cbcdcadad2cfdad3cad1d8ffd8d2ded6d391dcd0d2"><span class="__cf_email__" data-cfemail="89e6efefe0eaeca7ece7fdfbfcece4f9ece5fce7eec9eee4e8e0e5a7eae6e4">[email&#160;protected]</span></a><br>
       Website: <a href="https://www.kmentruempelung.com">www.kmentruempelung.com</a>
     </p>
 
@@ -97,7 +136,7 @@
   </div>
 </footer>
 
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 <script src="js/script.js"></script>
-</body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65dd6c47bd590da',t:'MTc5NjU4NjgyOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65dd6c47bd590da',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
